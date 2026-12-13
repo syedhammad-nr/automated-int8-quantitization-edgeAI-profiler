@@ -1,0 +1,46 @@
+# virtual environments
+.venv/
+venv/
+env/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# local state, never committed
+.env
+data/*.db
+data/*.db-*
+data/*.bak*
+data/user_settings.json
+data/samples/*
+!data/samples/.gitkeep
+data/calibration/*
+!data/calibration/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+reports/*
+!reports/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# model binaries and datasets of any kind (generated, uploaded or downloaded)
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+*.npz
+*.npy
+
+# editor / OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+
+dist/

@@ -1,0 +1,33 @@
+EDGEQUANT STUDIO - quick start (Windows 10/11)
+================================================
+Automated INT8 Quantization & Edge AI Optimization Profiler
+
+1. Install Python 3.11 or newer from https://www.python.org/downloads/
+   (tick "Add python.exe to PATH" in the installer). Python 3.14 is what it was built and tested on.
+
+2. Unzip this folder anywhere, open it, and double-click:
+        scripts\setup_windows.bat
+   (needs internet once; takes a few minutes; creates the ".venv" folder and installs the libraries)
+
+3. Start the app by double-clicking:
+        scripts\run_windows.bat
+   Your browser opens http://localhost:8501. Everything runs on your own PC; nothing is uploaded.
+
+4. First steps inside the app:
+   Overview -> "Load Sample Model" (trains a small demo CNN, 1-3 minutes, only the first time)
+   -> Quantization Studio -> Quantize model -> Benchmark Studio -> Run benchmark experiment
+   -> Recommendations -> Reports & Export -> Generate PDF report.
+
+5. Run the automated tests (optional):
+        scripts\setup_windows.bat --dev
+        scripts\run_tests.bat
+
+Read README.md for the full documentation (theory, formulas, architecture, limitations),
+docs\ARCHITECTURE.md for the technical design and docs\VIVA_GUIDE.md for viva preparation.
+
+If something fails: open "Settings & Diagnostics" in the app and press "Run diagnostics" - it lists
+missing packages, unwritable folders and other problems with the fix for each.
+
+Before you submit or present: read the code and the viva guide, run it yourself, and follow your
+college's rules about disclosing sources and help. Put your own name, roll number, college and guide
+on your report/title page; the MIT licence in LICENSE allows you to use and modify the code.

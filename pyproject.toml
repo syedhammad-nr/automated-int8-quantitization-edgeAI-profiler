@@ -1,0 +1,17 @@
+[project]
+name = "edgequant-studio"
+version = "1.0.0"
+description = "Automated INT8 Quantization & Edge AI Optimization Profiler - local, offline-first, real ONNX Runtime quantization and benchmarking."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider -ra"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+markers = [
+    "slow: tests that train the sample model or run many worker processes",
+]

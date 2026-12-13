@@ -1,0 +1,12 @@
+# FALLBACK ONLY - used by scripts\setup_windows.bat if the pinned requirements.txt cannot be installed
+# (for example on a different Python version). These unpinned versions were NOT verified together;
+# run the test-suite (scripts\run_tests.bat) to check your environment.
+streamlit>=1.40
+onnx>=1.16
+onnxruntime>=1.18
+numpy>=1.26
+pandas>=2.0
+plotly>=5.20
+psutil>=5.9
+pillow>=10.0
+reportlab>=4.0

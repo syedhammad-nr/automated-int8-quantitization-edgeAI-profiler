@@ -1,0 +1,15 @@
+# EdgeQuant Studio - runtime dependencies (direct, pinned).
+# Verified together on Windows 11 with Python 3.14.7 (all wheels are prebuilt; no compiler needed).
+# requirements-lock.txt holds the complete resolved set (including transitive packages).
+streamlit==1.66.1
+onnx==1.23.2
+onnxruntime==1.31.0
+numpy==2.5.4
+pandas==3.1.0
+plotly==7.1.0
+psutil==7.2.2
+pillow==13.0.0
+reportlab==5.1.0
+
+# Optional (NOT installed by default): PyTorch -> ONNX conversion in Model Lab.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu

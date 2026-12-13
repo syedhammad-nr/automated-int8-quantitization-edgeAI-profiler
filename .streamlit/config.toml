@@ -1,0 +1,28 @@
+[server]
+headless = true
+address = "localhost"
+port = 8501
+enableStaticServing = true
+maxUploadSize = 1024
+enableXsrfProtection = true
+runOnSave = false
+
+[browser]
+# No telemetry, ever.
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[global]
+developmentMode = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "stacktrace"
+
+[theme]
+base = "dark"
+primaryColor = "#06B6D4"
+backgroundColor = "#0f131c"
+secondaryBackgroundColor = "#181c24"
+textColor = "#dfe2ee"
+font = "sans-serif"
