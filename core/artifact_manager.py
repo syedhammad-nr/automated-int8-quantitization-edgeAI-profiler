@@ -38,6 +38,7 @@ class ArtifactManager:
         validate_size(len(data), self.s.max_model_bytes, "Uploaded model")
         dest = ensure_within(self.s.uploads_dir, self.s.uploads_dir / f"{sha256_bytes(data)[:10]}_{name}")
         if not dest.exists():
+            self.s.uploads_dir.mkdir(parents=True, exist_ok=True)
             tmp = dest.with_suffix(".part")
             tmp.write_bytes(data)
             tmp.replace(dest)
